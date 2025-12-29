@@ -1,0 +1,25 @@
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\bin\Debug\net9.0\ballgame.exe
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\bin\Debug\net9.0\ballgame.deps.json
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\bin\Debug\net9.0\ballgame.runtimeconfig.json
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\bin\Debug\net9.0\ballgame.dll
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\bin\Debug\net9.0\ballgame.pdb
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\bin\Debug\net9.0\SplashKitSDK.dll
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\obj\Debug\net9.0\ballgame.csproj.AssemblyReference.cache
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\obj\Debug\net9.0\ballgame.GeneratedMSBuildEditorConfig.editorconfig
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\obj\Debug\net9.0\ballgame.AssemblyInfoInputs.cache
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\obj\Debug\net9.0\ballgame.AssemblyInfo.cs
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\obj\Debug\net9.0\ballgame.csproj.CoreCompileInputs.cache
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\obj\Debug\net9.0\ballgame.csproj.Up2Date
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\obj\Debug\net9.0\ballgame.dll
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\obj\Debug\net9.0\refint\ballgame.dll
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\obj\Debug\net9.0\ballgame.pdb
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\obj\Debug\net9.0\ballgame.genruntimeconfig.cache
+D:\SEMESTER 1\Introduction to programing\WEEK5\ballgame\obj\Debug\net9.0\ref\ballgame.dll
+D:\SEMESTER 1\Introduction to programing\Control flow\ballgame\obj\Debug\net9.0\ballgame.csproj.AssemblyReference.cache
+D:\SEMESTER 1\Introduction to programing\Control flow\ballgame\obj\Debug\net9.0\ballgame.GeneratedMSBuildEditorConfig.editorconfig
+D:\SEMESTER 1\Introduction to programing\Control flow\ballgame\obj\Debug\net9.0\ballgame.AssemblyInfoInputs.cache
+D:\SEMESTER 1\Introduction to programing\Control flow\ballgame\obj\Debug\net9.0\ballgame.AssemblyInfo.cs
+D:\SEMESTER 1\Introduction to programing\Control flow\ballgame\obj\Debug\net9.0\ballgame.csproj.CoreCompileInputs.cache
+D:\SEMESTER 1\Introduction to programing\Control flow\ballgame\obj\Debug\net9.0\ballgame.dll
+D:\SEMESTER 1\Introduction to programing\Control flow\ballgame\obj\Debug\net9.0\refint\ballgame.dll
+D:\SEMESTER 1\Introduction to programing\Control flow\ballgame\obj\Debug\net9.0\ballgame.pdb
